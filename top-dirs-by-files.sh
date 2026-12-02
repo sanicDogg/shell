@@ -1,3 +1,5 @@
+#!/usr/bin/env bash
+
 TARGET_DIR="${1:-.}"
 
 find "$TARGET_DIR" -type f | awk '{
